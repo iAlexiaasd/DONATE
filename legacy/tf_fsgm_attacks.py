@@ -36,7 +36,7 @@ def generate_adversarial_example(image, epsilon):
 
 
 # Load and preprocess the image
-image_path = "./data/pizza_2.jpg"
+image_path = "../data/pizza_2.jpg"
 original_image = preprocess_image(image_path)
 
 # Generate adversarial example
