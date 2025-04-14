@@ -1,4 +1,4 @@
-# cp
+# DONATE
 
 Collection of my Google DevFest/Codelab 2024 with topic "Crafting Resilient AI: A Hands-on Workshop on Attacks, Defenses, and Alignment".
 
